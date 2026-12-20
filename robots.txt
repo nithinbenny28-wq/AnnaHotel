@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nithinbenny28-wq.github.io/AnnaHotel/sitemap.xml
