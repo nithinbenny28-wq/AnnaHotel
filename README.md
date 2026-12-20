@@ -23,7 +23,7 @@ Soup, Al Faham, Porotta & Breads, Noodles, Fried Rice, Chicken, Vegetarian, Beef
 ## Features
 
 - Sticky category navigation with active-section highlighting
-- "Order on WhatsApp" button (`wa.me/919605197051`)
+- "Order on WhatsApp" button (`wa.me/917012997146`)
 - Click-to-call numbers: 9605197051, 7012997146
 - SEO meta tags and JSON-LD (`Restaurant`) structured data
 
